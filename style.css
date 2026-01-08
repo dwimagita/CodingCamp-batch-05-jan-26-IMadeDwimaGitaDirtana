@@ -1,0 +1,10 @@
+/* =====================================
+   CSS TAMBAHAN (MINIMAL)
+   Menggunakan Tailwind sebagai utama
+===================================== */
+
+/* Menghilangkan outline default */
+input:focus, select:focus {
+    outline: none;
+}
+

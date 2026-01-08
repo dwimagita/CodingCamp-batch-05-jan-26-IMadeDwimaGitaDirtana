@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple To-Do List</title>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+    <!-- Container utama -->
+    <div class="bg-white p-6 rounded-lg shadow-md w-full max-w-md">
+
+        <!-- Judul aplikasi -->
+        <h1 class="bg-blue-500 font-bold mb-4 text-center">To-Do List</h1>
+
+        <!-- Form input to-do -->
+        <form id="todoForm" class="mb-4">
+            <div class="mb-2">
+                <!-- Input teks to-do -->
+                <input 
+                    type="text" 
+                    id="todoInput"
+                    placeholder="Masukkan to-do..."
+                    class="w-full p-2 border rounded"
+                >
+            </div>
+
+            <div class="mb-2">
+                <!-- Input tanggal -->
+                <input 
+                    type="date" 
+                    id="dateInput"
+                    class="w-full p-2 border rounded"
+                >
+            </div>
+
+            <!-- Tombol tambah -->
+            <button 
+                type="submit"
+                class="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600"
+            >
+                Tambah To-Do
+            </button>
+        </form>
+
+        <!-- Filter to-do -->
+        <select 
+            id="filterTodo"
+            class="w-full mb-4 p-2 border rounded"
+        >
+            <option value="all">Semua</option>
+            <option value="today">Hari Ini</option>
+        </select>
+
+        <!-- Daftar to-do -->
+        <ul id="todoList" class="space-y-2"></ul>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/script.js"></script>
+</body>
+</html>
